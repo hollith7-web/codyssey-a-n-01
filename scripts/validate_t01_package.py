@@ -5,10 +5,10 @@ import re
 from pathlib import Path
 
 from check_t01_candidates import inspect_image
-from review_t01_candidates import decide, score_reviews
+from review_t01_candidates import decide, palette_score, score_reviews
 from t01 import (
     AI_FINAL, AI_SUMMARY, ASSETS, CANDIDATES, FINAL, REPORT, SCENES, STYLE, SUMMARY, VERSIONS,
-    load_briefs, load_manifest, prompt_variables, read_json, read_prompt,
+    RECORDS, SPEC, indexed, load_briefs, load_manifest, prompt_variables, read_json, read_prompt,
 )
 
 REPORT_HEADINGS = {"검수 기준", "버전 비교", "선택 근거", "실패 분석", "AI 제안 검증"}
@@ -51,6 +51,9 @@ def prompts_check(root):
 
 def candidates_check(root):
     manifest = load_manifest(root)
+    specs = indexed(read_json(root / SPEC), "asset_id", ASSETS, SPEC)
+    reviews = indexed(read_json(root / RECORDS), "asset_id", ASSETS, RECORDS)
+    briefs = load_briefs(root)
     filenames = {path.name for path in (root / CANDIDATES).glob("*.png") if path.is_file()}
     require(filenames == {f"{asset}.png" for asset in ASSETS}, "후보 PNG와 매니페스트가 일대일로 대응해야 합니다.")
     for asset, row in manifest.items():
@@ -58,7 +61,14 @@ def candidates_check(root):
                 f"{asset}: 자산 출처 또는 CC0-1.0 라이선스 누락")
         require(row.get("seed_or_request_id") is not None and "expected_sample_issue" in row,
                 f"{asset}: 필수 매니페스트 필드 누락")
-    return "후보 18개 · 매니페스트 18건 일대일 · 출처와 라이선스"
+        path = root / row["filename"]
+        require(specs[asset] == {"asset_id": asset, **inspect_image(path)},
+                f"{asset}: 파일 규격과 규격 기록 불일치")
+        score, fraction = palette_score(path, briefs[row["scene_id"]]["purpose"]["palette"])
+        require(reviews[asset]["style_scores"]["palette"] == score
+                and reviews[asset]["style_metrics"]["palette"] == fraction,
+                f"{asset}: 픽셀에서 계산한 팔레트 점수 또는 비율 불일치")
+    return "후보 18개 · 매니페스트 18건 일대일 · 출처와 라이선스 · 규격과 팔레트 실측 일치"
 
 
 def final_check(root, style_min, ai_evaluation=False):
@@ -70,6 +80,8 @@ def final_check(root, style_min, ai_evaluation=False):
         require(summary.get("evaluation") == "ai_assisted", "AI 평가 요약에 평가 출처 표시가 필요합니다.")
     require(summary.get("style_min") == style_min and summary.get("selected_by_scene") == selected
             and summary.get("candidates") == results, "기본 판정 요약과 현재 검수 결과가 다릅니다.")
+    counts = {key: sum(not row["checks"][key] for row in results) for key in results[0]["checks"]}
+    require(summary.get("failure_counts") == counts, "조건별 탈락 수가 후보별 결과와 다릅니다.")
     final = root / (AI_FINAL if ai_evaluation else FINAL)
     require({path.name for path in final.glob("*.png")} == {f"{asset}.png" for asset in selected.values()},
             "최종 폴더에 장면별 선택 파일만 한 개씩 있어야 합니다.")
@@ -89,20 +101,27 @@ def final_check(root, style_min, ai_evaluation=False):
 
 def report_check(root):
     report = (root / REPORT).read_text(encoding="utf-8")
-    headings = set(re.findall(r"^##\s+(.+)$", report, re.MULTILINE))
-    require(REPORT_HEADINGS <= headings, "품질 보고서에 지정된 다섯 절이 필요합니다.")
-    analysis = re.search(r"^## 실패 분석\s*\n(.*?)(?=^## |\Z)", report, re.MULTILINE | re.DOTALL)
-    require(analysis is not None, "실패 분석 표를 찾을 수 없습니다.")
+    sections = dict(re.findall(r"^## ([^\n]+)\n(.*?)(?=^## |\Z)", report, re.MULTILINE | re.DOTALL))
+    require(all(sections.get(title, "").strip() for title in REPORT_HEADINGS),
+            "품질 보고서에 내용이 있는 다섯 절이 필요합니다.")
     failed = {}
-    for line in analysis[1].splitlines():
+    cases = set()
+    for line in sections["실패 분석"].splitlines():
         if line.startswith("|") and line.endswith("|"):
             cells = [field.strip() for field in line[1:-1].split("|")]
-            if len(cells) == 4 and cells[0].strip("\x60") in ASSETS and all(cells[1:]):
-                failed[cells[0].strip("\x60")] = cells[1]
+            if len(cells) != 4 or not all(cells[1:]):
+                continue
+            asset = cells[0].strip("`")
+            if asset in ASSETS:
+                failed[asset] = cells[1]
+                cases.add(asset)
+            elif "__service" in asset and asset.partition("__service")[0] in ASSETS:
+                cases.add(asset)
     distinct = {" ".join(reason.split()) for reason in failed.values()}
     require(len(failed) >= 3 and len(distinct) >= 3,
             "서로 다른 원인의 모의 후보 실패 분석 세 건 이상이 필요합니다.")
-    return len(failed)
+    # 서비스 파일은 패키지 검증 대상 밖이지만 보고서의 사례 수에는 포함한다.
+    return len(cases)
 
 
 def validate(root, style_min, ai_evaluation=False):

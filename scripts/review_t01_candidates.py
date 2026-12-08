@@ -110,7 +110,8 @@ def review_is_complete(record, brief):
             return False
         if style_mode.get(name) == "human" and has_reason(rationale.get(name)):
             continue
-        if style_mode.get(name) == "auto" and metrics.get(name) is not None and valid_score(human_scores.get(name)):
+        if (style_mode.get(name) == "auto" and metrics.get(name) is not None
+                and valid_score(human_scores.get(name)) and has_reason(rationale.get(name))):
             continue
         return False
     return True
@@ -141,7 +142,7 @@ def score_reviews(root, style_min, ai_evaluation=False):
     incomplete = []
     for asset, (scene, version) in ASSETS.items():
         record = reviews[asset]
-        if record.get("image_sha256") and record["image_sha256"] != digest(root / manifest[asset]["filename"]):
+        if record.get("image_sha256") != digest(root / manifest[asset]["filename"]):
             incomplete.append(asset)
             continue
         human_review = review_is_complete(record, briefs[scene])
