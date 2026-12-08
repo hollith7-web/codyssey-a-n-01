@@ -63,6 +63,10 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_reported",
+      "rationale_origin": "learner"
     }
   },
   {
@@ -129,6 +133,10 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_reported",
+      "rationale_origin": "learner"
     }
   },
   {
@@ -195,6 +203,10 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_reported",
+      "rationale_origin": "learner"
     }
   },
   {
@@ -211,30 +223,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "돛단배",
+      "등대"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9725824991861979
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -258,6 +273,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -274,30 +294,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "돛단배",
+      "등대"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9787960052490234
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -321,6 +344,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -337,30 +365,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "돛단배",
+      "등대"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 2,
+      "texture": 2
     },
     "style_metrics": {
       "palette": 0.9784984588623047
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+      "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+      "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -384,6 +415,11 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -400,30 +436,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "작업대",
+      "파란 수정"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 2,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9792795181274414
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -447,6 +486,11 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -463,30 +507,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "작업대",
+      "파란 수정"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 2,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.978754997253418
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -510,6 +557,11 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -526,30 +578,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "작업대",
+      "파란 수정"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 2,
+      "texture": 2
     },
     "style_metrics": {
       "palette": 0.9802646636962891
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+      "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+      "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -573,6 +628,11 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -589,30 +649,35 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [
+      "워터마크"
+    ],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "하단에 SAMPLE 워터마크가 보인다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9702377319335938
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -638,6 +703,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -654,30 +724,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9816217422485352
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -701,6 +774,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -717,30 +795,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 1,
+      "texture": 2
     },
     "style_metrics": {
       "palette": 0.9814815521240234
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -764,6 +845,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -780,30 +866,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "책장",
+      "빛나는 지도"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 2,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.979278564453125
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -827,6 +916,11 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -843,30 +937,32 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "빛나는 지도"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "지도 삼각형만 확인된다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9924850463867188
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -889,6 +985,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -905,30 +1006,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "책장",
+      "빛나는 지도"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 1,
+      "texture": 2
     },
     "style_metrics": {
       "palette": 0.9795188903808594
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -952,6 +1056,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -968,30 +1077,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "공중 다리",
+      "비행선"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9754571914672852
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -1015,6 +1127,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -1031,30 +1148,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "공중 다리",
+      "비행선"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 2,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9755916595458984
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위 광원 표현은 약하다.",
+      "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+      "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -1078,6 +1198,11 @@
         "density": "요소 사이와 화면 가장자리에 여백이 있다.",
         "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -1094,30 +1219,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "공중 다리",
+      "비행선"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+      "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 1,
+      "texture": 2
     },
     "style_metrics": {
       "palette": 0.9782276153564453
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+      "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+      "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+      "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -1141,6 +1269,11 @@
         "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
         "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   }
 ]

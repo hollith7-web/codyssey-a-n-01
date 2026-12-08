@@ -42,9 +42,9 @@ OpenAI의 Codex 내장 ImageGen을 사용했다. 서비스가 반환한 원본 �
 
 2026-12-08에 OpenAI 안내를 확인했다. ChatGPT 이미지 생성은 지원 지역에서 플랜별 한도가 적용되며, 제한에 도달하면 서비스에 표시된 시간 이후 재시도할 수 있다. 이 실험은 별도 API 키나 구매 절차 없이 내장 도구로 실행했다. 출력물 이용 조건은 적용 약관의 콘텐츠 조항을 따른다. [이미지 기능과 한도](https://help.openai.com/en/articles/11084440-images-in-chatgpt) · [OpenAI 이용 약관](https://openai.com/policies/row-terms-of-use/)
 
-## AI 평가 결과 재현
+## 학습자 검수 확인과 AI 비교 이력
 
-달빛 숲은 학습자 검수 결과를 사용한다. 2~6번 장면은 사람 검수 기록이 완성되기 전까지 이미지의 AI 관찰값을 사용하고, 후보별 시각 검수 출처를 요약에 기록한다. AI 평가 선별본과 점수는 `outputs/ai_evaluation/`와 `reports/ai_evaluation/`에서 확인할 수 있다.
+달빛 숲의 점수와 근거는 학습자가 자신의 관찰로 작성했다. 2~6번 장면과 서비스 후보의 검수는 학습자가 이미지를 직접 보고 초안 점수와 이유를 확인하여 채택했다. 두 검수 기록의 `review_provenance`에 확인 여부와 근거 문장의 출처를 남겼다. 확인 전 AI 평가의 선별본과 점수는 커밋 `fb8f324`와 `outputs/ai_evaluation/`, `reports/ai_evaluation/`에 보존한다. 아래 명령을 다시 실행하면 실행 시점의 검수 기록으로 AI 비교 결과를 갱신한다.
 
 ```sh
 python -X utf8 scripts/review_t01_candidates.py --ai-evaluation --style-min 6
@@ -61,4 +61,4 @@ Python 3.12.16과 Pillow 13.0.0에서 생성한 모의 후보 PNG 18개를 같�
 후보 18 / 규격 통과 17 / 규격 탈락 1
 ```
 
-AI 평가 결과는 파일 규격, 필수·금지 요소, 스타일 평균, 원본과의 바이트 일치 검사를 거쳤다. 과제 제출용 검증은 위의 사람 검수 절차로 실행한다. 서비스 후보는 모의 후보 최종 6장과 패키지 자동 검증에서 제외한다.
+과제 제출용 선별 결과와 검증 로그는 `reports/review_summary.json`, `reports/review_summary_style7.json`, `reports/validation.txt`에 저장했다. 최종 6장은 `outputs/final/`에 있다. 서비스 후보는 모의 후보 선별 및 패키지 자동 검증의 대상에서 제외한다.

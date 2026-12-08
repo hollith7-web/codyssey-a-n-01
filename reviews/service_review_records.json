@@ -18,30 +18,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "망원경과 관측 돔의 실루엣이 확인된다.",
+      "forbidden_elements": "실제 로고나 워터마크는 관찰되지 않는다."
     },
     "style_metrics": {
       "palette": 0.9999096988520307
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 1,
+      "density": 1,
+      "texture": 1
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "팔레트 혼합색 거리 기준 안의 픽셀이 99.99%다.",
+      "lighting": "야경과 밝은 지평선이 있지만 왼쪽 위 광원은 분명하지 않다.",
+      "density": "테두리, 라벨과 두 보조 엠블럼이 한 화면에 모여 있다.",
+      "texture": "은하와 별의 질감은 보이지만 여백과 테두리에서 굵기 차이가 크다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -61,6 +64,11 @@
         "density": "테두리, 라벨과 두 보조 엠블럼이 한 화면에 모여 있다.",
         "texture": "은하와 별의 질감은 보이지만 여백과 테두리에서 굵기 차이가 크다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -82,30 +90,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "망원경과 관측 돔의 실루엣이 확인된다.",
+      "forbidden_elements": "실제 로고나 워터마크는 관찰되지 않는다."
     },
     "style_metrics": {
       "palette": 0.9771048434483337
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 2,
+      "texture": 0
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "팔레트 혼합색 거리 기준 안의 픽셀이 97.71%다.",
+      "lighting": "단색 채움과 외곽선 위주이며 왼쪽 위 광원 표현이 약하다.",
+      "density": "망원경과 관측 돔이 좌우로 분리되어 있다.",
+      "texture": "하늘과 모래 표면이 매끈하고 종이 입자가 거의 보이지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -125,6 +136,11 @@
         "density": "망원경과 관측 돔이 좌우로 분리되어 있다.",
         "texture": "하늘과 모래 표면이 매끈하고 종이 입자가 거의 보이지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -146,30 +162,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "망원경과 관측 돔의 실루엣이 확인된다.",
+      "forbidden_elements": "실제 로고나 워터마크는 관찰되지 않는다."
     },
     "style_metrics": {
       "palette": 0.9979046318129673
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 2,
+      "texture": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "팔레트 혼합색 거리 기준 안의 픽셀이 99.79%다.",
+      "lighting": "왼쪽 위의 따뜻한 빛과 두 아이콘 윤곽이 읽힌다.",
+      "density": "두 주요 사물이 좌우로 분리되고 프레임 안쪽에 여백이 있다.",
+      "texture": "하늘과 사구에 잔 입자가 있고 검은 윤곽선이 유지된다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -189,6 +208,11 @@
         "density": "두 주요 사물이 좌우로 분리되고 프레임 안쪽에 여백이 있다.",
         "texture": "하늘과 사구에 잔 입자가 있고 검은 윤곽선이 유지된다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   },
   {
@@ -210,30 +234,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "망원경",
+      "관측 돔"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "망원경과 관측 돔의 실루엣이 확인된다.",
+      "forbidden_elements": "실제 로고나 워터마크는 관찰되지 않는다."
     },
     "style_metrics": {
       "palette": 0.9998918929918678
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 2,
+      "texture": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "팔레트 혼합색 거리 기준 안의 픽셀이 99.99%다.",
+      "lighting": "왼쪽 위에서 내려오는 부드러운 빛이 이전 버전보다 분명하다.",
+      "density": "왼쪽 망원경과 오른쪽 돔 사이의 여백과 외곽선이 유지된다.",
+      "texture": "사구와 하늘에 고운 종이 결이 보이고 두 사물의 테두리를 침범하지 않는다."
     },
     "ai_review_draft": {
       "required_met": [
@@ -253,6 +280,11 @@
         "density": "왼쪽 망원경과 오른쪽 돔 사이의 여백과 외곽선이 유지된다.",
         "texture": "사구와 하늘에 고운 종이 결이 보이고 두 사물의 테두리를 침범하지 않는다."
       }
+    },
+    "review_provenance": {
+      "visual_review": "learner_confirmed",
+      "rationale_origin": "ai_draft",
+      "confirmation": "학습자가 원본 후보를 모두 직접 보고 초안의 점수와 판단 근거를 확인하여 채택했다."
     }
   }
 ]
