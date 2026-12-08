@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 from PIL import Image
 
 from t01 import (
-    ASSETS, CANDIDATES, FINAL, RECORDS, SCENES, SPEC, STYLE, SUMMARY, VERSIONS,
+    AI_FINAL, AI_SUMMARY, ASSETS, CANDIDATES, FINAL, RECORDS, SCENES, SPEC, STYLE, SUMMARY, VERSIONS,
     indexed, load_briefs, load_manifest, read_json, write_json,
 )
 
@@ -116,7 +116,23 @@ def review_is_complete(record, brief):
     return True
 
 
-def score_reviews(root, style_min):
+def ai_review_is_complete(draft, brief):
+    if not isinstance(draft, dict):
+        return False
+    required = draft.get("required_met")
+    forbidden = draft.get("forbidden_found")
+    scores = draft.get("style_scores", {})
+    rationale = draft.get("style_rationale", {})
+    names = [item["name"] for item in brief["required_elements"]]
+    return (
+        isinstance(required, list) and all(name in names for name in required)
+        and len(required) == len(set(required))
+        and isinstance(forbidden, list) and all(has_reason(name) for name in forbidden)
+        and all(valid_score(scores.get(name)) and has_reason(rationale.get(name)) for name in STYLE)
+    )
+
+
+def score_reviews(root, style_min, ai_evaluation=False):
     manifest = load_manifest(root)
     briefs = load_briefs(root)
     specs = indexed(read_json(root / SPEC), "asset_id", ASSETS, SPEC)
@@ -125,23 +141,35 @@ def score_reviews(root, style_min):
     incomplete = []
     for asset, (scene, version) in ASSETS.items():
         record = reviews[asset]
-        if (record.get("image_sha256") and record["image_sha256"] != digest(root / manifest[asset]["filename"])
-                or not review_is_complete(record, briefs[scene])):
+        if record.get("image_sha256") and record["image_sha256"] != digest(root / manifest[asset]["filename"]):
             incomplete.append(asset)
             continue
-        score = sum(record["style_scores"][name] for name in STYLE)
+        human_review = review_is_complete(record, briefs[scene])
+        observation = record if human_review else record.get("ai_review_draft")
+        if not human_review and (not ai_evaluation or not ai_review_is_complete(observation, briefs[scene])):
+            incomplete.append(asset)
+            continue
+        required_met = observation["required_met"]
+        required_total = len(briefs[scene]["required_elements"])
+        forbidden_found = observation["forbidden_found"]
+        style_scores = observation["style_scores"].copy()
+        style_scores["palette"] = record["style_scores"]["palette"]
+        score = sum(style_scores[name] for name in STYLE)
         checks = {
             "spec": specs[asset].get("spec_pass") is True,
-            "required_elements": len(record["required_met"]) == record["required_total"],
-            "forbidden_elements": not record["forbidden_found"],
+            "required_elements": len(required_met) == required_total,
+            "forbidden_elements": not forbidden_found,
             "style": score >= style_min,
         }
-        results.append({
+        result = {
             "asset_id": asset, "scene_id": scene, "prompt_version": version,
             "style_score": score, "checks": checks,
-            "required_met_count": len(record["required_met"]),
-            "required_total": record["required_total"], "forbidden_found": record["forbidden_found"],
-        })
+            "required_met_count": len(required_met),
+            "required_total": required_total, "forbidden_found": forbidden_found,
+        }
+        if ai_evaluation:
+            result["visual_review_source"] = "human" if human_review else "ai"
+        results.append(result)
     if incomplete:
         raise ValueError(f"검수 미완료 또는 이미지 변경 {len(incomplete)}건: {', '.join(incomplete)}")
     return manifest, results
@@ -188,16 +216,23 @@ def copy_final(root, final_dir, manifest, selected):
             (final_dir / f"{asset}.png").unlink(missing_ok=True)
 
 
-def run_review(root, style_min, output, final_dir):
-    manifest, results = score_reviews(root, style_min)
+def run_review(root, style_min, output, final_dir, ai_evaluation=False):
+    if ai_evaluation and (
+        output.resolve() == (root / SUMMARY).resolve() or final_dir.resolve() == (root / FINAL).resolve()
+    ):
+        raise ValueError("AI 평가에는 별도 요약 파일과 이미지 폴더를 지정해야 합니다.")
+    manifest, results = score_reviews(root, style_min, ai_evaluation)
     selected = decide(results, style_min)
     if output.resolve() in {(root / path).resolve() for path in (SPEC, RECORDS)}:
         raise ValueError("판정 요약 출력은 규격·검수 입력 파일과 달라야 합니다.")
     copy_final(root, final_dir, manifest, selected)
     counts = {key: sum(not row["checks"][key] for row in results) for key in results[0]["checks"]}
-    write_json(output, {
+    summary = {
         "style_min": style_min, "candidates": results, "selected_by_scene": selected, "failure_counts": counts,
-    })
+    }
+    if ai_evaluation:
+        summary["evaluation"] = "ai_assisted"
+    write_json(output, summary)
     for row in results:
         checks = row["checks"]
         status = "pass" if checks["spec"] else "reject"
@@ -214,15 +249,18 @@ def run_review(root, style_min, output, final_dir):
 def main():
     parser = argparse.ArgumentParser(description="검수 기록으로 장면마다 최종 후보 한 장을 선별한다")
     parser.add_argument("--style-min", type=int, choices=range(9), default=6)
-    parser.add_argument("--output", default=str(SUMMARY))
-    parser.add_argument("--final-dir", default=str(FINAL))
+    parser.add_argument("--output")
+    parser.add_argument("--final-dir")
     parser.add_argument("--prepare", action="store_true", help="팔레트 자동 점수와 작성용 검수 기록을 준비한다")
+    parser.add_argument("--ai-evaluation", action="store_true", help="AI 관찰 기록을 포함해 별도의 선별 결과를 만든다")
     args = parser.parse_args()
     try:
         if args.prepare:
             prepare_reviews(Path.cwd())
             return 0
-        return run_review(Path.cwd(), args.style_min, Path(args.output), Path(args.final_dir))
+        output = Path(args.output) if args.output else (AI_SUMMARY if args.ai_evaluation else SUMMARY)
+        final_dir = Path(args.final_dir) if args.final_dir else (AI_FINAL if args.ai_evaluation else FINAL)
+        return run_review(Path.cwd(), args.style_min, output, final_dir, args.ai_evaluation)
     except (OSError, ValueError, KeyError, TypeError) as error:
         print(f"[Fail] {error}")
         return 1

@@ -21,6 +21,8 @@ SPEC = Path("reports/spec_check.json")
 RECORDS = Path("reviews/review_records.json")
 SUMMARY = Path("reports/review_summary.json")
 FINAL = Path("outputs/final")
+AI_SUMMARY = Path("reports/ai_evaluation/review_summary.json")
+AI_FINAL = Path("outputs/ai_evaluation/final")
 REPORT = Path("reports/QUALITY_REPORT.md")
 
 

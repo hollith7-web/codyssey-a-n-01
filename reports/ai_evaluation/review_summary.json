@@ -1,0 +1,346 @@
+{
+  "style_min": 6,
+  "candidates": [
+    {
+      "asset_id": "scene_01__prompt_v1",
+      "scene_id": "scene_01",
+      "prompt_version": "v1",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "human",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_01__prompt_v2",
+      "scene_id": "scene_01",
+      "prompt_version": "v2",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "human",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_01__prompt_v3",
+      "scene_id": "scene_01",
+      "prompt_version": "v3",
+      "style_score": 8,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": true
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "human",
+      "decision": "select",
+      "reason": "네 조건을 충족하고 장면 내 순위가 가장 높습니다 (8점)."
+    },
+    {
+      "asset_id": "scene_02__prompt_v1",
+      "scene_id": "scene_02",
+      "prompt_version": "v1",
+      "style_score": 4,
+      "checks": {
+        "spec": false,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "규격 불일치, 스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_02__prompt_v2",
+      "scene_id": "scene_02",
+      "prompt_version": "v2",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_02__prompt_v3",
+      "scene_id": "scene_02",
+      "prompt_version": "v3",
+      "style_score": 8,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": true
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "select",
+      "reason": "네 조건을 충족하고 장면 내 순위가 가장 높습니다 (8점)."
+    },
+    {
+      "asset_id": "scene_03__prompt_v1",
+      "scene_id": "scene_03",
+      "prompt_version": "v1",
+      "style_score": 5,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_03__prompt_v2",
+      "scene_id": "scene_03",
+      "prompt_version": "v2",
+      "style_score": 5,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_03__prompt_v3",
+      "scene_id": "scene_03",
+      "prompt_version": "v3",
+      "style_score": 8,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": true
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "select",
+      "reason": "네 조건을 충족하고 장면 내 순위가 가장 높습니다 (8점)."
+    },
+    {
+      "asset_id": "scene_04__prompt_v1",
+      "scene_id": "scene_04",
+      "prompt_version": "v1",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": false,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [
+        "워터마크"
+      ],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "금지 요소 발견, 스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_04__prompt_v2",
+      "scene_id": "scene_04",
+      "prompt_version": "v2",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_04__prompt_v3",
+      "scene_id": "scene_04",
+      "prompt_version": "v3",
+      "style_score": 7,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": true
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "select",
+      "reason": "네 조건을 충족하고 장면 내 순위가 가장 높습니다 (7점)."
+    },
+    {
+      "asset_id": "scene_05__prompt_v1",
+      "scene_id": "scene_05",
+      "prompt_version": "v1",
+      "style_score": 5,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_05__prompt_v2",
+      "scene_id": "scene_05",
+      "prompt_version": "v2",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": false,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 1,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "필수 요소 누락, 스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_05__prompt_v3",
+      "scene_id": "scene_05",
+      "prompt_version": "v3",
+      "style_score": 7,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": true
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "select",
+      "reason": "네 조건을 충족하고 장면 내 순위가 가장 높습니다 (7점)."
+    },
+    {
+      "asset_id": "scene_06__prompt_v1",
+      "scene_id": "scene_06",
+      "prompt_version": "v1",
+      "style_score": 4,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_06__prompt_v2",
+      "scene_id": "scene_06",
+      "prompt_version": "v2",
+      "style_score": 5,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": false
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "reject",
+      "reason": "스타일 6점 미달 사유로 탈락했습니다."
+    },
+    {
+      "asset_id": "scene_06__prompt_v3",
+      "scene_id": "scene_06",
+      "prompt_version": "v3",
+      "style_score": 7,
+      "checks": {
+        "spec": true,
+        "required_elements": true,
+        "forbidden_elements": true,
+        "style": true
+      },
+      "required_met_count": 2,
+      "required_total": 2,
+      "forbidden_found": [],
+      "visual_review_source": "ai",
+      "decision": "select",
+      "reason": "네 조건을 충족하고 장면 내 순위가 가장 높습니다 (7점)."
+    }
+  ],
+  "selected_by_scene": {
+    "scene_01": "scene_01__prompt_v3",
+    "scene_02": "scene_02__prompt_v3",
+    "scene_03": "scene_03__prompt_v3",
+    "scene_04": "scene_04__prompt_v3",
+    "scene_05": "scene_05__prompt_v3",
+    "scene_06": "scene_06__prompt_v3"
+  },
+  "failure_counts": {
+    "spec": 1,
+    "required_elements": 1,
+    "forbidden_elements": 1,
+    "style": 12
+  },
+  "evaluation": "ai_assisted"
+}

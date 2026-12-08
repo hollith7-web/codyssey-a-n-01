@@ -7,7 +7,7 @@ from pathlib import Path
 from check_t01_candidates import inspect_image
 from review_t01_candidates import decide, score_reviews
 from t01 import (
-    ASSETS, CANDIDATES, FINAL, REPORT, SCENES, STYLE, SUMMARY, VERSIONS,
+    AI_FINAL, AI_SUMMARY, ASSETS, CANDIDATES, FINAL, REPORT, SCENES, STYLE, SUMMARY, VERSIONS,
     load_briefs, load_manifest, prompt_variables, read_json, read_prompt,
 )
 
@@ -61,14 +61,16 @@ def candidates_check(root):
     return "후보 18개 · 매니페스트 18건 일대일 · 출처와 라이선스"
 
 
-def final_check(root, style_min):
-    manifest, results = score_reviews(root, style_min)
+def final_check(root, style_min, ai_evaluation=False):
+    manifest, results = score_reviews(root, style_min, ai_evaluation)
     selected = decide(results, style_min)
     require(len(selected) == len(SCENES), "장면별 합격 후보가 한 장씩 필요합니다.")
-    summary = read_json(root / SUMMARY)
+    summary = read_json(root / (AI_SUMMARY if ai_evaluation else SUMMARY))
+    if ai_evaluation:
+        require(summary.get("evaluation") == "ai_assisted", "AI 평가 요약에 평가 출처 표시가 필요합니다.")
     require(summary.get("style_min") == style_min and summary.get("selected_by_scene") == selected
             and summary.get("candidates") == results, "기본 판정 요약과 현재 검수 결과가 다릅니다.")
-    final = root / FINAL
+    final = root / (AI_FINAL if ai_evaluation else FINAL)
     require({path.name for path in final.glob("*.png")} == {f"{asset}.png" for asset in selected.values()},
             "최종 폴더에 장면별 선택 파일만 한 개씩 있어야 합니다.")
     for row in results:
@@ -103,12 +105,12 @@ def report_check(root):
     return len(failed)
 
 
-def validate(root, style_min):
+def validate(root, style_min, ai_evaluation=False):
     checks = (
         ("브리프", lambda: briefs_check(root)),
         ("프롬프트", lambda: prompts_check(root)),
         ("후보", lambda: candidates_check(root)),
-        ("최종", lambda: final_check(root, style_min)),
+        ("최종", lambda: final_check(root, style_min, ai_evaluation)),
         ("품질 보고서", lambda: report_check(root)),
     )
     errors = 0
@@ -124,7 +126,8 @@ def validate(root, style_min):
             errors += 1
             print(f"[Fail] {label} · {error}")
     if not errors:
-        print(f"[Pass] 후보 18 / 최종 6 / 프롬프트 버전 3 / 실패 분석 {analysis_count}")
+        label = "AI 평가 · " if ai_evaluation else ""
+        print(f"[Pass] {label}후보 18 / 최종 6 / 프롬프트 버전 3 / 실패 분석 {analysis_count}")
     return int(errors > 0)
 
 
@@ -132,8 +135,9 @@ def main():
     parser = argparse.ArgumentParser(description="A-N-01 제출 패키지를 검증한다")
     parser.add_argument("--root", default=".")
     parser.add_argument("--style-min", type=int, choices=range(9), default=6)
+    parser.add_argument("--ai-evaluation", action="store_true", help="AI 평가용으로 선별한 패키지를 검증한다")
     args = parser.parse_args()
-    return validate(Path(args.root), args.style_min)
+    return validate(Path(args.root), args.style_min, args.ai_evaluation)
 
 
 if __name__ == "__main__":

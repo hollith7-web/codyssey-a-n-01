@@ -13,30 +13,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "돌문",
+      "초승달 문양"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "돌문·초승달 아이콘이 보인다.",
+      "forbidden_elements": "금지 요소는 없다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9794168472290039
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "두 색 선명",
+      "lighting": "광원 안 보임",
+      "density": "아이콘이 위쪽에 몰림",
+      "texture": "입자가 굵음"
     },
     "ai_review_draft": {
       "required_met": [
@@ -76,30 +79,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "돌문",
+      "초승달 문양"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "돌문·초승달 아이콘이 보인다.",
+      "forbidden_elements": "금지 요소는 없다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 0,
+      "density": 1,
+      "texture": 1
     },
     "style_metrics": {
       "palette": 0.9818258285522461
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "색 대비 뚜렷",
+      "lighting": "광원 안 보임",
+      "density": "아이콘이 왼쪽에 몰림",
+      "texture": "입자가 굵음"
     },
     "ai_review_draft": {
       "required_met": [
@@ -139,30 +145,33 @@
         "texture": "human"
       }
     },
-    "required_met": null,
+    "required_met": [
+      "돌문",
+      "초승달 문양"
+    ],
     "required_total": 2,
-    "forbidden_found": null,
+    "forbidden_found": [],
     "content_rationale": {
-      "required_elements": null,
-      "forbidden_elements": null
+      "required_elements": "돌문·초승달 아이콘이 보인다.",
+      "forbidden_elements": "금지 요소는 없다."
     },
     "style_scores": {
       "palette": 2,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "lighting": 2,
+      "density": 2,
+      "texture": 2
     },
     "style_metrics": {
       "palette": 0.9811830520629883
     },
     "human_style_scores": {
-      "palette": null
+      "palette": 2
     },
     "style_rationale": {
-      "palette": null,
-      "lighting": null,
-      "density": null,
-      "texture": null
+      "palette": "두 색 선명",
+      "lighting": "왼쪽 위 빛",
+      "density": "아이콘 위아래 분리",
+      "texture": "입자가 고움"
     },
     "ai_review_draft": {
       "required_met": [
