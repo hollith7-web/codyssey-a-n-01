@@ -44,6 +44,19 @@ OpenAI의 Codex 내장 ImageGen을 사용했다. 서비스가 반환한 원본 �
 
 ## 검증 결과
 
+### 동료평가 빠른 검증
+
+저장소 루트에서 아래 명령으로 커밋된 후보 규격과 패키지의 현재 검수 상태를 확인한다. 후보 생성 명령과 `--prepare`는 빠른 검증에 필요하지 않다.
+
+```sh
+python -X utf8 scripts/check_t01_candidates.py
+python -X utf8 scripts/validate_t01_package.py --style-min 6
+```
+
+- 첫 명령은 `reports/spec_check.json`을 갱신한다. 터미널에서 의도적으로 남긴 `scene_02__prompt_v1`의 `size_mismatch`와 집계(후보 18개, 규격 통과 17개, 탈락 1개)를 확인한다.
+- 두 번째 명령은 수동 검수 상태까지 확인한다. 초기 자료로 실행하면 최종 항목에 `검수 미완료 또는 이미지 변경 18건`이 표시된다. `reviews/review_records.json`에서 후보별 필수·금지 요소와 스타일 근거를 기록하고 선별을 다시 실행한 뒤 최종 패키지를 검증한다.
+- 실패 사례의 원인과 재생성 절차는 [품질 보고서](reports/QUALITY_REPORT.md), 선택 근거와 수동 평가는 [후보 검수 기록](reviews/review_records.json)에서 확인한다.
+
 Python 3.12.16과 Pillow 13.0.0에서 생성한 모의 후보 PNG 18개를 같은 환경에서 모두 바이트 단위로 재현했다. 후보 규격 검사의 실제 표준 출력 요약은 아래와 같다.
 
 ```text
