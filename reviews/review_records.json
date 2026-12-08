@@ -1,0 +1,1137 @@
+[
+  {
+    "asset_id": "scene_01__prompt_v1",
+    "image_sha256": "9ca0acef0943ff85ae5ab1daaf9379b93fc6d35d5d913e96dd368bf0dfc61154",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9794168472290039
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "돌문",
+        "초승달 문양"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_01__prompt_v2",
+    "image_sha256": "f087b94e70185161c40623cc6b58885d7d27d1a8574660a50195309ab15617c6",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9818258285522461
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "돌문",
+        "초승달 문양"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_01__prompt_v3",
+    "image_sha256": "589a88eaae77ee123a6c4d8d073d89c22a7e56763296a5e714abefa440fd5164",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9811830520629883
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "돌문",
+        "초승달 문양"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 2,
+        "density": 2,
+        "texture": 2
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_02__prompt_v1",
+    "image_sha256": "57574028aa575da0d21fc604251479dfb723df2cbf467cb8ebfd7a9a13f616ee",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9725824991861979
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "돛단배",
+        "등대"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_02__prompt_v2",
+    "image_sha256": "70e34c461fce7dbd2dccbd8c0a665c834c7acf02eead1573767f00b927d5b969",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9787960052490234
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "돛단배",
+        "등대"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_02__prompt_v3",
+    "image_sha256": "0546cf1d7f50175b3c8551a841be35d477493fd5a14a4500271d40678a11a82f",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9784984588623047
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "돛단배",
+        "등대"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 2,
+        "density": 2,
+        "texture": 2
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_03__prompt_v1",
+    "image_sha256": "4b4f2c2519b0d28518d1e2fd4169ce4a51d4dc3c8f7221937f8106fdbed2a1e4",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9792795181274414
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "작업대",
+        "파란 수정"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 2,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_03__prompt_v2",
+    "image_sha256": "b53751573ce8a064f7f9b88d020d7b51d7b7edfa8af11ad65ac91f9c0b806212",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.978754997253418
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "작업대",
+        "파란 수정"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 2,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_03__prompt_v3",
+    "image_sha256": "b3fbaf363c5b386dd6adaebff34e6f82634c597b2fe94f5337aded7880363791",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9802646636962891
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "작업대",
+        "파란 수정"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 2,
+        "density": 2,
+        "texture": 2
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_04__prompt_v1",
+    "image_sha256": "1d50ccb628d251bb2f2c3822c5222365c98dd789d826db2885db932524abafe6",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9702377319335938
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "망원경",
+        "관측 돔"
+      ],
+      "forbidden_found": [
+        "워터마크"
+      ],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "하단에 SAMPLE 워터마크가 보인다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_04__prompt_v2",
+    "image_sha256": "b641311cd5fc4fbba2abbe57fa9061d042940783cfa01f1fb9f193d6df54c43e",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9816217422485352
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "망원경",
+        "관측 돔"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_04__prompt_v3",
+    "image_sha256": "45edc35cf4baa03e5a32b1838c736691c9b010ce1184f539e71ed053c84ed9b3",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9814815521240234
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "망원경",
+        "관측 돔"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 2,
+        "density": 1,
+        "texture": 2
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_05__prompt_v1",
+    "image_sha256": "6493348f1f0959b63179802e625e3e6a50dcf24636651fc7acf93d10e04d802b",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.979278564453125
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "책장",
+        "빛나는 지도"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 2,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_05__prompt_v2",
+    "image_sha256": "d0130fbf409fde36513d4a7bbf1ef58901e24097cc565212f0786389ff5f4ea4",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9924850463867188
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "빛나는 지도"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "지도 삼각형만 확인된다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_05__prompt_v3",
+    "image_sha256": "da1dc6406e12532cc6cf1715feab72874e1bb9af5743563af3b656a703ae78b3",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9795188903808594
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "책장",
+        "빛나는 지도"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 2,
+        "density": 1,
+        "texture": 2
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_06__prompt_v1",
+    "image_sha256": "5395a55a8422a0870c6454f561947ff8a736b500f222e94ba62455e026180391",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9754571914672852
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "공중 다리",
+        "비행선"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 1,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_06__prompt_v2",
+    "image_sha256": "c5246b99a24b15625d188c3d1ef8baba93800497a013dee8ce9242c4b7f04bd7",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9755916595458984
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "공중 다리",
+        "비행선"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 0,
+        "density": 2,
+        "texture": 1
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위 광원 표현은 약하다.",
+        "density": "요소 사이와 화면 가장자리에 여백이 있다.",
+        "texture": "옅은 종이 질감 대신 비교적 굵은 점이 흩어져 있다."
+      }
+    }
+  },
+  {
+    "asset_id": "scene_06__prompt_v3",
+    "image_sha256": "f9300f4f891c3e54e4496cfa0831d137890aad95f5b93b375421d94ba2a24fbc",
+    "mode": {
+      "spec": "auto",
+      "required_elements": "human",
+      "forbidden_elements": "human",
+      "style": {
+        "palette": "auto",
+        "lighting": "human",
+        "density": "human",
+        "texture": "human"
+      }
+    },
+    "required_met": null,
+    "required_total": 2,
+    "forbidden_found": null,
+    "content_rationale": {
+      "required_elements": null,
+      "forbidden_elements": null
+    },
+    "style_scores": {
+      "palette": 2,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "style_metrics": {
+      "palette": 0.9782276153564453
+    },
+    "human_style_scores": {
+      "palette": null
+    },
+    "style_rationale": {
+      "palette": null,
+      "lighting": null,
+      "density": null,
+      "texture": null
+    },
+    "ai_review_draft": {
+      "required_met": [
+        "공중 다리",
+        "비행선"
+      ],
+      "forbidden_found": [],
+      "content_rationale": {
+        "required_elements": "브리프의 두 아이콘이 따로 보인다.",
+        "forbidden_elements": "지정된 금지 요소는 관찰되지 않는다."
+      },
+      "style_scores": {
+        "palette": 2,
+        "lighting": 2,
+        "density": 1,
+        "texture": 2
+      },
+      "style_rationale": {
+        "palette": "브리프의 어두운 배경색과 밝은 중심 도형색이 구분된다.",
+        "lighting": "왼쪽 위에 부드러운 빛이 보이고 윤곽이 유지된다.",
+        "density": "아이콘 배치가 한쪽에 치우치거나 바깥쪽 여백이 좁다.",
+        "texture": "고운 종이 입자가 윤곽을 가리지 않는다."
+      }
+    }
+  }
+]

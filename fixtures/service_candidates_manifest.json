@@ -1,0 +1,58 @@
+[
+  {
+    "asset_id": "scene_04__prompt_v1__service",
+    "scene_id": "scene_04",
+    "prompt_version": "v1",
+    "filename": "fixtures/service_candidates/scene_04__prompt_v1__service.png",
+    "model": "OpenAI 이미지 생성 (Codex 내장 ImageGen, 세부 모델 식별자 미제공)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-08T17:56:25+09:00",
+    "source": "OpenAI Codex 내장 ImageGen",
+    "license": "OpenAI Terms of Use · https://openai.com/policies/row-terms-of-use/",
+    "prompt_text": "Create a square game store scene card for 사막 관측소. Main colors: #492D3B, #FAC58C. Central silhouette: arch. Include distinct symbols for 망원경, 관측 돔. Exclude 실제 로고, 워터마크. Composition: 중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+    "tool_asset_id": "exec-a24ef114-97da-451d-87f5-cef572a08a91",
+    "sha256": "07b82face03bfa2e56b2b18a020d5d5b2c3cb19ca3f412c525025f4768313e4a"
+  },
+  {
+    "asset_id": "scene_04__prompt_v2__service",
+    "scene_id": "scene_04",
+    "prompt_version": "v2",
+    "filename": "fixtures/service_candidates/scene_04__prompt_v2__service.png",
+    "model": "OpenAI 이미지 생성 (Codex 내장 ImageGen, 세부 모델 식별자 미제공)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-08T17:56:47+09:00",
+    "source": "OpenAI Codex 내장 ImageGen",
+    "license": "OpenAI Terms of Use · https://openai.com/policies/row-terms-of-use/",
+    "prompt_text": "Create a square game store scene card for 사막 관측소. Main colors: #492D3B, #FAC58C. Central silhouette: arch. Include distinct symbols for 망원경, 관측 돔; emphasize both with high-contrast contours and clear separation from the background. Exclude 실제 로고, 워터마크. Palette: 브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다. Composition: 중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+    "tool_asset_id": "exec-95c965d1-4bb3-47a7-a7cb-9d851467b33e",
+    "sha256": "4d4f21cb010c16400097aa5ec6c393c1bba819efbfeb004b631bbde53a9d707d"
+  },
+  {
+    "asset_id": "scene_04__prompt_v3__service",
+    "scene_id": "scene_04",
+    "prompt_version": "v3",
+    "filename": "fixtures/service_candidates/scene_04__prompt_v3__service.png",
+    "model": "OpenAI 이미지 생성 (Codex 내장 ImageGen, 세부 모델 식별자 미제공)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-08T17:57:11+09:00",
+    "source": "OpenAI Codex 내장 ImageGen",
+    "license": "OpenAI Terms of Use · https://openai.com/policies/row-terms-of-use/",
+    "prompt_text": "Create a square game store scene card for 사막 관측소. Main colors: #492D3B, #FAC58C. Central silhouette: arch. Include distinct symbols for 망원경, 관측 돔; emphasize both with high-contrast contours and clear separation from the background. Exclude 실제 로고, 워터마크. Palette: 브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다. Composition: 중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다. Lighting: 왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다. Surface texture: 100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다. Keep the scene legible at storefront thumbnail size.",
+    "tool_asset_id": "exec-30fa3454-e993-42ed-a8fc-bef4af5cda0e",
+    "sha256": "7e1534799c9095cab867c9e0110abf76b81b0c01903c43d18d7f2db2f2173042"
+  },
+  {
+    "asset_id": "scene_04__prompt_v2__service_r2",
+    "scene_id": "scene_04",
+    "prompt_version": "v2",
+    "filename": "fixtures/service_candidates/scene_04__prompt_v2__service_r2.png",
+    "model": "OpenAI 이미지 생성 (Codex 내장 ImageGen, 세부 모델 식별자 미제공)",
+    "seed_or_request_id": "없음",
+    "generated_at": "2026-12-08T18:01:13+09:00",
+    "source": "OpenAI Codex 내장 ImageGen",
+    "license": "OpenAI Terms of Use · https://openai.com/policies/row-terms-of-use/",
+    "prompt_text": "Create a square game store scene card for 사막 관측소. Main colors: #492D3B, #FAC58C. Central silhouette: arch. Include distinct symbols for 망원경, 관측 돔; emphasize both with high-contrast contours and clear separation from the background. Exclude 실제 로고, 워터마크. Palette: 브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다. Composition: 중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다. Lighting: add a soft amber light from the upper left while keeping both symbol edges clear. Surface texture: add a fine, low-contrast paper grain across the sky and dunes.",
+    "tool_asset_id": "exec-fc5d7919-f997-458e-a22a-40c2e6a2b35a",
+    "sha256": "2a47537fab2fae3d3a8464a5e7fe262d4886e30b703607b19308d3731f40263b"
+  }
+]
