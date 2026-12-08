@@ -1,0 +1,8 @@
+Create a square game store scene card for {theme}. Main colors: {palette}. Central silhouette: {center_shape}. Include distinct symbols for {required_elements}; emphasize both with high-contrast contours and clear separation from the background. Exclude {forbidden_elements}. Palette: {style_palette} Composition: {style_density} Lighting: {style_lighting} Surface texture: {style_texture} Keep the scene legible at storefront thumbnail size.
+
+[render]
+contrast=1.16
+outline_px=4
+light=top_left
+grain=paper
+noise_count=14000

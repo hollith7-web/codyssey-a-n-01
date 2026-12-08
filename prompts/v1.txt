@@ -1,0 +1,7 @@
+Create a square game store scene card for {theme}. Main colors: {palette}. Central silhouette: {center_shape}. Include distinct symbols for {required_elements}. Exclude {forbidden_elements}. Composition: {style_density}
+
+[render]
+contrast=1.0
+outline_px=0
+light=none
+grain=dots
