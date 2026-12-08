@@ -1,0 +1,116 @@
+[
+  {
+    "scene_id": "scene_01",
+    "purpose": {
+      "theme": "달빛 숲의 입구",
+      "palette": ["#102B31", "#A4CA84"],
+      "center_shape": "arch"
+    },
+    "required_elements": [
+      {"name": "돌문", "icon_kind": "square"},
+      {"name": "초승달 문양", "icon_kind": "triangle"}
+    ],
+    "forbidden_elements": ["판독 가능한 글자", "사람 얼굴"],
+    "style_rules": {
+      "palette": "브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다.",
+      "lighting": "왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다.",
+      "density": "중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+      "texture": "100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다."
+    }
+  },
+  {
+    "scene_id": "scene_02",
+    "purpose": {
+      "theme": "안개 낀 항구",
+      "palette": ["#24374E", "#A8D2E6"],
+      "center_shape": "triangle"
+    },
+    "required_elements": [
+      {"name": "돛단배", "icon_kind": "triangle"},
+      {"name": "등대", "icon_kind": "square"}
+    ],
+    "forbidden_elements": ["실제 상표", "판독 가능한 글자"],
+    "style_rules": {
+      "palette": "브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다.",
+      "lighting": "왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다.",
+      "density": "중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+      "texture": "100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다."
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "purpose": {
+      "theme": "수정 공방",
+      "palette": ["#302652", "#82CCE5"],
+      "center_shape": "diamond"
+    },
+    "required_elements": [
+      {"name": "작업대", "icon_kind": "square"},
+      {"name": "파란 수정", "icon_kind": "triangle"}
+    ],
+    "forbidden_elements": ["사람 얼굴", "워터마크"],
+    "style_rules": {
+      "palette": "브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다.",
+      "lighting": "왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다.",
+      "density": "중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+      "texture": "100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다."
+    }
+  },
+  {
+    "scene_id": "scene_04",
+    "purpose": {
+      "theme": "사막 관측소",
+      "palette": ["#492D3B", "#FAC58C"],
+      "center_shape": "arch"
+    },
+    "required_elements": [
+      {"name": "망원경", "icon_kind": "triangle"},
+      {"name": "관측 돔", "icon_kind": "circle"}
+    ],
+    "forbidden_elements": ["실제 로고", "워터마크"],
+    "style_rules": {
+      "palette": "브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다.",
+      "lighting": "왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다.",
+      "density": "중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+      "texture": "100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다."
+    }
+  },
+  {
+    "scene_id": "scene_05",
+    "purpose": {
+      "theme": "지하 기록보관소",
+      "palette": ["#1D3043", "#9FD6C4"],
+      "center_shape": "square"
+    },
+    "required_elements": [
+      {"name": "책장", "icon_kind": "square"},
+      {"name": "빛나는 지도", "icon_kind": "triangle"}
+    ],
+    "forbidden_elements": ["사람 얼굴", "판독 가능한 개인정보"],
+    "style_rules": {
+      "palette": "브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다.",
+      "lighting": "왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다.",
+      "density": "중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+      "texture": "100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다."
+    }
+  },
+  {
+    "scene_id": "scene_06",
+    "purpose": {
+      "theme": "하늘 다리",
+      "palette": ["#243A63", "#F1BDB0"],
+      "center_shape": "hexagon"
+    },
+    "required_elements": [
+      {"name": "공중 다리", "icon_kind": "square"},
+      {"name": "비행선", "icon_kind": "circle"}
+    ],
+    "forbidden_elements": ["실제 상표", "워터마크"],
+    "style_rules": {
+      "palette": "브리프의 두 색이 배경과 중심 도형을 주도하고 아이콘이 배경에서 구분된다.",
+      "lighting": "왼쪽 위를 밝게 하되 중심 도형과 아이콘의 윤곽을 유지한다.",
+      "density": "중심 도형과 두 아이콘 사이에 여백을 두고 화면 밖으로 잘리는 요소가 없게 한다.",
+      "texture": "100% 확대에서 보이는 고운 입자를 사용하고 아이콘의 윤곽을 가리지 않는다."
+    }
+  }
+]
